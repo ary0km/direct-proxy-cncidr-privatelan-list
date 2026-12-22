@@ -6,10 +6,10 @@
 
 | 文件 | 条目数 | 适用策略 | 说明 |
 |---|---:|---|---|
-| `direct-cleaned.list` | 108,194 | `DIRECT` | 国内直连域名表。基于上游 `direct.txt` 移除过宽通用后缀（`wang`、`yun`）及部分常见遥测/统计域名（共 8 条）。 |
-| `proxy-cleaned.list` | 26,679 | `PROXY` | 境外代理域名表。基于上游 `proxy.txt` 移除与 `direct.txt` 冲突的条目（含 `.cn`/`.中国`）及常见遥测域名（共 223 条）。 |
-| `cncidr-cleaned.list` | 5,427 | `DIRECT,no-resolve` | 中国大陆 IP 段表（引用时建议加 `no-resolve` 以避免触发本地 DNS 解析）。经检查无保留/私有段。 |
-| `crypto-cleaned.list` | 406 | `PROXY` | 加密货币 / 链上应用代理域名表。合并两份公开列表后剔除归因追踪域名、`.cn` 域名、冲突项及过宽关键词（共 13 条）。 |
+| `direct-cleaned.list` | 108,194 | `DIRECT` | 基于上游 `direct.txt` 移除过宽通用后缀（`wang`、`yun`）|
+| `proxy-cleaned.list` | 26,679 | `PROXY` | 基于上游 `proxy.txt` 移除与 `direct.txt` 冲突的条目|
+| `cncidr-cleaned.list` | 5,427 | `DIRECT,no-resolve` | IP 段表 |
+| `crypto-cleaned.list` | 406 | `PROXY` | |
 
 > 提示：引用时建议将外链固定到本仓库的具体 commit SHA，避免内容随后续改动漂移。
 
